@@ -18,6 +18,7 @@ public:
             temp/=10;
 
         }
+        
         int digit = sum+product;
         return n%digit==0;
     }
