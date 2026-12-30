@@ -21,6 +21,7 @@ public:
         }
         int minimum=*min_element(array.begin(),array.end());
         return minimum;
+        
     }
 };
 // @lc code=end
