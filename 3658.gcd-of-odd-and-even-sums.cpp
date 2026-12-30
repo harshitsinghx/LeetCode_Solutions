@@ -18,6 +18,7 @@ public:
             else
                  sumodd+=i;
         }
+        
         return gcd(sumodd,sumeven);
     }
 };
