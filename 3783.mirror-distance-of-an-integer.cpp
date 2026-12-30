@@ -16,6 +16,7 @@ public:
         }
 
         return abs(n-r);
+        
     }
 };
 // @lc code=end
