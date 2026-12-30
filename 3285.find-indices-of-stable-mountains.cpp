@@ -19,6 +19,7 @@ public:
         }
         return array;
     }
+    
 };
 // @lc code=end
 
